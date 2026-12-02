@@ -1,0 +1,24 @@
+openapi: 3.0.3
+info:
+  title: Tello Mission Control Hub API
+  version: 1.0.0
+  description: API REST de supervisió externa del servidor Broker DJI Tello.
+paths:
+  /api/v1/queue:
+    get:
+      summary: Retorna el client pilot actual i el llistat ordenat d'usuaris en cua FIFO
+      responses:
+        '200':
+          description: Estat de la cua
+  /api/v1/history:
+    get:
+      summary: Registre cronològic d'ordres executades, marques de temps i identificadors
+      responses:
+        '200':
+          description: Historial d'ordres
+  /api/v1/telemetry:
+    get:
+      summary: Darrera captura d'estat del dispositiu (bateria, alçada, temperatures i velocitat)
+      responses:
+        '200':
+          description: Darrera telemetria registrada

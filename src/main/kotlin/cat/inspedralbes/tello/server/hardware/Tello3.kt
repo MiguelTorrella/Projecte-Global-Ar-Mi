@@ -1,3 +1,5 @@
+package cat.inspedralbes.tello.server.hardware
+
 import java.net.DatagramPacket
 import java.net.DatagramSocket
 import java.net.InetAddress
